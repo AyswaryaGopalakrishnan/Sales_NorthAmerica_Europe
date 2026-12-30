@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-12-30T08:22:51.187281Z",
+  "_captured_run_id": "r_871461cd7088481191871dd1d29262b8",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.SALES has 48 observations and 9 variables.",
+    "NOTE: There were 48 observations read from the data set WORK.SALES.",
+    "NOTE: The data set WORK.SALES has 48 observations and 11 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_pearson_spearman_corr",
+  "source_file": "Sales.sas",
+  "source_blob_sha": "bb1a0cb1bfeb76ff76ddae60344fc3c556bdde04",
+  "source_commit": "bcdf0f19e647705c76ecd581ab359bbf09dcc7ba",
+  "notes": "Sales.csv import replaced by a 48-row inline datalines block with the same columns; the author's derived-variable steps and the PROC steps in this bundle are unchanged."
+}

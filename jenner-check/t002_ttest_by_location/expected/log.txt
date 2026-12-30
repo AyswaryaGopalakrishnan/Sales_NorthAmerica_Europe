@@ -1,0 +1,46 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2
+3          data sales;
+4           infile datalines;
+5           input Location :$12. Season :$8. SalesUnit Price AdvertisingSpending Design Quality Promotion :$11. SalesforceExperience :$7.;
+6           datalines;
+55         ;
+56         run;
+
+NOTE: The data set WORK.SALES has 48 observations and 9 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+57
+58         data Sales;
+59          set Sales;
+60          price_2 = Price**2;
+61          ad_2= AdvertisingSpending**2;
+62         run;
+
+NOTE: There were 48 observations read from the data set WORK.SALES.
+NOTE: The data set WORK.SALES has 48 observations and 11 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+63
+64         data sales;
+65          set sales;
+66          if Design= 1 AND Quality= 1 then Product_Type=1;
+67          if Design= 1 AND Quality= 2 then Product_Type=2;
+68          if Design= 2 AND Quality= 1 then Product_Type=3;
+69          if Design= 2 AND Quality= 2 then Product_Type=4;
+70         run;
+
+NOTE: There were 48 observations read from the data set WORK.SALES.
+NOTE: The data set WORK.SALES has 48 observations and 12 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
