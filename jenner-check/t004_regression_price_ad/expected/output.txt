@@ -1,0 +1,161 @@
+                                           Regression of Price on Sales Unit    08:22 Wednesday, December 30, 2026     1
+
+                                                   The REG Procedure
+                                                     Model: MODEL1                                                      
+                                             Dependent Variable: SalesUnit                                              
+
+                                         Number of Observations Read        48
+                                         Number of Observations Used        48
+
+                                                 Analysis of Variance                       
+
+                                                       Sum of     Mean
+                           Source                 DF   Squares    Square   F Value    Pr > F
+                           ---------------  --------  --------  --------  --------  --------
+                           Model                   1  20338100  20338100     62.46    <.0001
+                           Error                  46  14978260    325614                    
+                           Corrected Total        47  35316360                              
+
+                               Root MSE           570.62627    R-Square            0.5759
+                               Dependent Mean    8207.08333    Adj R-Sq            0.5667
+                               Coeff Var            6.95285
+
+                                                  Parameter Estimates                      
+
+                                                   Parameter   Standard                    
+                             Variable         DF    Estimate      Error   t Value  Pr > |t|
+                             ---------  --------  ----------  ---------  --------  --------
+                             Intercept         1  9814.06554  219.38072     44.74    <.0001
+                             Price             1   -33.46572    4.23445     -7.90    <.0001
+
+
+                                      Regression of Price & Price^2 on Sales Unit                                      2
+                                                                                08:22 Wednesday, December 30, 2026
+
+                                                   The REG Procedure
+                                                     Model: MODEL1                                                      
+                                             Dependent Variable: SalesUnit                                              
+
+                                         Number of Observations Read        48
+                                         Number of Observations Used        48
+
+                                                 Analysis of Variance                       
+
+                                                       Sum of     Mean
+                           Source                 DF   Squares    Square   F Value    Pr > F
+                           ---------------  --------  --------  --------  --------  --------
+                           Model                   2  20353310  10176655     30.61    <.0001
+                           Error                  45  14963050    332512                    
+                           Corrected Total        47  35316360                              
+
+                               Root MSE           576.63872    R-Square            0.5763
+                               Dependent Mean    8207.08333    Adj R-Sq            0.5575
+                               Coeff Var            7.02611
+
+                                                  Parameter Estimates                      
+
+                                                   Parameter   Standard                    
+                             Variable         DF    Estimate      Error   t Value  Pr > |t|
+                             ---------  --------  ----------  ---------  --------  --------
+                             Intercept         1  9695.76661  595.89162     16.27    <.0001
+                             Price             1   -27.84037   26.64769     -1.04    0.3017
+                             price_2           1    -0.05656    0.26447     -0.21    0.8316
+
+
+                                          Regression of Ad Spend on Sales Unit  08:22 Wednesday, December 30, 2026     3
+
+                                                   The REG Procedure
+                                                     Model: MODEL1                                                      
+                                             Dependent Variable: SalesUnit                                              
+
+                                         Number of Observations Read        48
+                                         Number of Observations Used        48
+
+                                                 Analysis of Variance                       
+
+                                                       Sum of     Mean
+                           Source                 DF   Squares    Square   F Value    Pr > F
+                           ---------------  --------  --------  --------  --------  --------
+                           Model                   1   2973573   2973573      4.23    0.0454
+                           Error                  46  32342787    703104                    
+                           Corrected Total        47  35316360                              
+
+                               Root MSE           838.51301    R-Square            0.0842
+                               Dependent Mean    8207.08333    Adj R-Sq            0.0643
+                               Coeff Var           10.21694
+
+                                                  Parameter Estimates                           
+
+                                                        Parameter   Standard                    
+                        Variable                   DF    Estimate      Error   t Value  Pr > |t|
+                        -------------------  --------  ----------  ---------  --------  --------
+                        Intercept                   1  8771.45113  299.93371     29.24    <.0001
+                        AdvertisingSpending         1    -1.15763    0.56291     -2.06    0.0454
+
+
+                                         Regression of Ad & Ad^2 on Sales Unit  08:22 Wednesday, December 30, 2026     4
+
+                                                   The REG Procedure
+                                                     Model: MODEL1                                                      
+                                             Dependent Variable: SalesUnit                                              
+
+                                         Number of Observations Read        48
+                                         Number of Observations Used        48
+
+                                                 Analysis of Variance                       
+
+                                                       Sum of     Mean
+                           Source                 DF   Squares    Square   F Value    Pr > F
+                           ---------------  --------  --------  --------  --------  --------
+                           Model                   2   5750487   2875244      4.38    0.0183
+                           Error                  45  29565872    657019                    
+                           Corrected Total        47  35316360                              
+
+                               Root MSE           810.56732    R-Square            0.1628
+                               Dependent Mean    8207.08333    Adj R-Sq            0.1256
+                               Coeff Var            9.87644
+
+                                                  Parameter Estimates                           
+
+                                                        Parameter   Standard                    
+                        Variable                   DF    Estimate      Error   t Value  Pr > |t|
+                        -------------------  --------  ----------  ---------  --------  --------
+                        Intercept                   1  7570.83747  652.01002     11.61    <.0001
+                        AdvertisingSpending         1     4.41446    2.76444      1.60    0.1173
+                        ad_2                        1    -0.00534    0.00260     -2.06    0.0456
+
+
+                                   Regression pf Ad Spend & Ad Spend^2 on Sales Unit                                   5
+                                                                                08:22 Wednesday, December 30, 2026
+
+                                                   The REG Procedure
+                                                     Model: MODEL1                                                      
+                                             Dependent Variable: SalesUnit                                              
+
+                                         Number of Observations Read        48
+                                         Number of Observations Used        48
+
+                                                 Analysis of Variance                       
+
+                                                       Sum of     Mean
+                           Source                 DF   Squares    Square   F Value    Pr > F
+                           ---------------  --------  --------  --------  --------  --------
+                           Model                   4  21555096   5388774     16.84    <.0001
+                           Error                  43  13761263    320029                    
+                           Corrected Total        47  35316360                              
+
+                               Root MSE           565.71139    R-Square            0.6103
+                               Dependent Mean    8207.08333    Adj R-Sq            0.5741
+                               Coeff Var            6.89297
+
+                                                  Parameter Estimates                           
+
+                                                        Parameter   Standard                    
+                        Variable                   DF    Estimate      Error   t Value  Pr > |t|
+                        -------------------  --------  ----------  ---------  --------  --------
+                        Intercept                   1  9004.20673  700.57726     12.85    <.0001
+                        Price                       1   -30.87174   26.45898     -1.17    0.2497
+                        price_2                     1    -0.00881    0.26169     -0.03    0.9733
+                        AdvertisingSpending         1     3.50163    1.94798      1.80    0.0793
+                        ad_2                        1    -0.00352    0.00184     -1.91    0.0630
+

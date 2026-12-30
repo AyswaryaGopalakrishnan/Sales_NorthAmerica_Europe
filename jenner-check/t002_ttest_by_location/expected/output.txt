@@ -1,0 +1,92 @@
+                                             T-Test Sales Unit by location      08:23 Wednesday, December 30, 2026     1
+
+                                                  The TTEST Procedure
+                                                  Variable:  SalesUnit
+
+                Location      Method                N      Mean   Std Dev   Std Err   Minimum   Maximum
+                ------------  -------------  --------  --------  --------  --------  --------  --------
+                Europe                             24    8569.4     794.4     162.2    6845.0   10151.0
+                NorthAmerica                       24    7844.8     794.0     162.1    6469.0    9167.0
+                Diff (1-2)    Pooled                      724.7     794.2     229.3                    
+                Diff (1-2)    Satterthwaite               724.7               229.3                    
+
+                Location      Method             Mean     95% CL Mean       Std Dev    95% CL Std Dev  
+                ------------  -------------  --------  --------  --------  --------  --------  --------
+                Europe                         8569.4    8234.0    8904.9     794.4     617.4    1114.4
+                NorthAmerica                   7844.8    7509.5    8180.0     794.0     617.1    1113.8
+                Diff (1-2)    Pooled            724.7     263.2    1186.2     794.2     660.0     997.5
+                Diff (1-2)    Satterthwaite     724.7     263.2    1186.2                              
+
+                                 Method         Variances        DF   t Value  Pr > |t|
+                                 -------------  ---------  --------  --------  --------
+                                 Pooled         Equal            46      3.16    0.0028
+                                 Satterthwaite  Unequal          46      3.16    0.0028
+
+                                                 Equality of Variances              
+
+                                    Method      Num DF    Den DF   F Value    Pr > F
+                                    --------  --------  --------  --------  --------
+                                    Folded F        23        23      1.00    0.9981
+
+
+                                                T-Test Price by Location        08:23 Wednesday, December 30, 2026     2
+
+                                                  The TTEST Procedure
+                                                    Variable:  Price
+
+                Location      Method                N      Mean   Std Dev   Std Err   Minimum   Maximum
+                ------------  -------------  --------  --------  --------  --------  --------  --------
+                Europe                             24   49.6917   18.6914    3.8154   21.6000   81.3000
+                NorthAmerica                       24   46.3458   20.8410    4.2541   20.0000   81.2000
+                Diff (1-2)    Pooled                     3.3458   19.7954    5.7144                    
+                Diff (1-2)    Satterthwaite              3.3458              5.7144                    
+
+                Location      Method             Mean     95% CL Mean       Std Dev    95% CL Std Dev  
+                ------------  -------------  --------  --------  --------  --------  --------  --------
+                Europe                        49.6917   41.7990   57.5843   18.6914   14.5272   26.2195
+                NorthAmerica                  46.3458   37.5455   55.1462   20.8410   16.1979   29.2349
+                Diff (1-2)    Pooled           3.3458   -8.1567   14.8484   19.7954   16.4495   24.8627
+                Diff (1-2)    Satterthwaite    3.3458   -8.1604   14.8520                              
+
+                                 Method         Variances        DF   t Value  Pr > |t|
+                                 -------------  ---------  --------  --------  --------
+                                 Pooled         Equal            46      0.59    0.5611
+                                 Satterthwaite  Unequal      45.465      0.59    0.5611
+
+                                                 Equality of Variances              
+
+                                    Method      Num DF    Den DF   F Value    Pr > F
+                                    --------  --------  --------  --------  --------
+                                    Folded F        23        23      1.24    0.6059
+
+
+                                               T-Test Price by Ads Spend        08:23 Wednesday, December 30, 2026     3
+
+                                                  The TTEST Procedure
+                                             Variable:  AdvertisingSpending
+
+                Location      Method                N      Mean   Std Dev   Std Err   Minimum   Maximum
+                ------------  -------------  --------  --------  --------  --------  --------  --------
+                Europe                             24     479.3     216.2   44.1367     143.0     894.0
+                NorthAmerica                       24     495.8     222.7   45.4514     154.0     894.0
+                Diff (1-2)    Pooled                   -16.4583     219.5   63.3552                    
+                Diff (1-2)    Satterthwaite            -16.4583             63.3552                    
+
+                Location      Method             Mean     95% CL Mean       Std Dev    95% CL Std Dev  
+                ------------  -------------  --------  --------  --------  --------  --------  --------
+                Europe                          479.3     388.0     570.6     216.2     168.1     303.3
+                NorthAmerica                    495.8     401.7     589.8     222.7     173.1     312.3
+                Diff (1-2)    Pooled         -16.4583    -144.0     111.1     219.5     182.4     275.6
+                Diff (1-2)    Satterthwaite  -16.4583    -144.0     111.1                              
+
+                                 Method         Variances        DF   t Value  Pr > |t|
+                                 -------------  ---------  --------  --------  --------
+                                 Pooled         Equal            46     -0.26    0.7962
+                                 Satterthwaite  Unequal       45.96     -0.26    0.7962
+
+                                                 Equality of Variances              
+
+                                    Method      Num DF    Den DF   F Value    Pr > F
+                                    --------  --------  --------  --------  --------
+                                    Folded F        23        23      1.06    0.8893
+

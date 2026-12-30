@@ -1,0 +1,59 @@
+                                                  Pearson Correlation           08:22 Wednesday, December 30, 2026     1
+
+                                                   The CORR Procedure
+
+                                 3  Variables:  SalesUnit Price    AdvertisingSpending
+
+
+                                                   Simple Statistics
+
+               Variable                    N        Mean     Std Dev         Sum     Minimum      Maximum
+
+               SalesUnit                  48  8207.08333   866.84019      393940  6469.00000  10151.00000
+               Price                      48    48.01875    19.65649        2305    20.00000     81.30000
+               AdvertisingSpending        48   487.52083   217.28078       23401   143.00000    894.00000
+
+
+                                        Pearson Correlation Coefficients, N = 48
+                                              Prob > |r| under H0: Rho=0
+
+                                                  SalesUnit         Price  AdvertisingSpending
+
+                          SalesUnit                 1.00000      -0.75887             -0.29017
+                                                                   <.0001               0.0454
+
+                          Price                    -0.75887       1.00000              0.34508
+                                                     <.0001                             0.0163
+
+                          AdvertisingSpending      -0.29017       0.34508              1.00000
+                                                     0.0454        0.0163
+
+                                                  Spearman Correlation          08:22 Wednesday, December 30, 2026     2
+
+                                                   The CORR Procedure
+
+                                 3  Variables:  SalesUnit Price    AdvertisingSpending
+
+
+                                                   Simple Statistics
+
+               Variable                    N        Mean     Std Dev      Median     Minimum      Maximum
+
+               SalesUnit                  48  8207.08333   866.84019  8320.50000  6469.00000  10151.00000
+               Price                      48    48.01875    19.65649    47.25000    20.00000     81.30000
+               AdvertisingSpending        48   487.52083   217.28078   450.50000   143.00000    894.00000
+
+
+                                       Spearman Correlation Coefficients, N = 48
+                                              Prob > |r| under H0: Rho=0
+
+                                                  SalesUnit         Price  AdvertisingSpending
+
+                          SalesUnit                 1.00000      -0.76339             -0.22033
+                                                                   <.0001               0.1324
+
+                          Price                    -0.76339       1.00000              0.27131
+                                                     <.0001                             0.0621
+
+                          AdvertisingSpending      -0.22033       0.27131              1.00000
+                                                     0.1324        0.0621

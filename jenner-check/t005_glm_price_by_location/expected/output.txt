@@ -1,0 +1,118 @@
+                                         Impact of Price And Location on Sales  08:22 Wednesday, December 30, 2026     1
+
+                                                   The GLM Procedure
+                                                Class Level Information        
+
+                                        Class       Levels  Values             
+                                        --------  --------  -------------------
+                                        Location         2  NorthAmerica Europe
+
+                                         Number of Observations Read        48
+                                         Number of Observations Used        48
+
+
+                                         Impact of Price And Location on Sales  08:22 Wednesday, December 30, 2026     2
+
+                                                   The GLM Procedure
+                                             Dependent Variable: SalesUnit                     
+
+                                                        Sum of                                 
+                        Source                 DF      Squares  Mean Square   F Value    Pr > F
+                        ---------------  --------  -----------  -----------  --------  --------
+                        Model                   4  28915003.13   7228750.78     48.56    <.0001
+                        Error                  43   6401356.54    148868.76                    
+                        Corrected Total        47  35316359.67                                 
+
+                                     R-Square  Coeff Var  Root MSE  SalesUnit Mean
+                                     --------  ---------  --------  --------------
+                                     0.818742   4.701246  385.8351        8207.083
+
+                         Source                DF    Type I SS  Mean Square   F Value    Pr > F
+                         --------------  --------  -----------  -----------  --------  --------
+                         Price                  1  20338099.82  20338099.82    136.62    <.0001
+                         price_2                1     15210.16     15210.16      0.10    0.7508
+                         Location               1   8543581.04   8543581.04     57.39    <.0001
+                         Price*Location         1     18112.11     18112.11      0.12    0.7289
+
+                         Source                DF  Type III SS  Mean Square   F Value    Pr > F
+                         --------------  --------  -----------  -----------  --------  --------
+                         Price                  1  1144272.141  1144272.141      7.69    0.0082
+                         price_2                1   106559.514   106559.514      0.72    0.4022
+                         Location               1  1456928.878  1456928.878      9.79    0.0032
+                         Price*Location         1    18112.109    18112.109      0.12    0.7289
+
+                                                                     Standard                    
+                      Parameter                         Estimate        Error   t Value  Pr > |t|
+                      ---------------------------  -------------  -----------  --------  --------
+                      Intercept                    10709.37267 B  469.2356648     22.82    <.0001
+                      Price                          -51.68912 B   18.9434117     -2.73    0.0092
+                      price_2                          0.15284      0.1806470      0.85    0.4022
+                      Location       NorthAmerica   -955.30837 B  305.3698732     -3.13    0.0032
+                      Location       Europe            0.00000 B            .         .         .
+                      Price*Location NorthAmerica      2.03603 B    5.8371717      0.35    0.7289
+                      Price*Location Europe            0.00000 B            .         .         .
+
+ NOTE: The X'X matrix has been found to be singular, and a generalized inverse was used to solve the normal equations.
+       Terms whose estimates are followed by the letter 'B' are not uniquely estimable.
+
+
+                                        Impact of Promotion & Location on Sales                                        3
+                                                                                08:22 Wednesday, December 30, 2026
+
+                                                   The GLM Procedure
+                                                Class Level Information          
+
+                                       Class        Levels  Values               
+                                       ---------  --------  ---------------------
+                                       Promotion         2  Promotion NoPromotion
+                                       Location          2  NorthAmerica Europe  
+
+                                         Number of Observations Read        48
+                                         Number of Observations Used        48
+
+
+                                        Impact of Promotion & Location on Sales                                        4
+                                                                                08:22 Wednesday, December 30, 2026
+
+                                                   The GLM Procedure
+                                             Dependent Variable: SalesUnit                     
+
+                                                        Sum of                                 
+                        Source                 DF      Squares  Mean Square   F Value    Pr > F
+                        ---------------  --------  -----------  -----------  --------  --------
+                        Model                   3   6310226.04   2103408.68      3.19    0.0327
+                        Error                  44  29006133.63    659230.31                    
+                        Corrected Total        47  35316359.67                                 
+
+                                     R-Square  Coeff Var  Root MSE  SalesUnit Mean
+                                     --------  ---------  --------  --------------
+                                     0.178677   9.893039  811.9300        8207.083
+
+                       Source                    DF    Type I SS  Mean Square   F Value    Pr > F
+                       ------------------  --------  -----------  -----------  --------  --------
+                       Promotion                  1     8512.667     8512.667      0.01    0.9100
+                       Location                   1  6301701.333  6301701.333      9.56    0.0034
+                       Promotion*Location         1       12.042       12.042      0.00    0.9966
+
+                       Source                    DF  Type III SS  Mean Square   F Value    Pr > F
+                       ------------------  --------  -----------  -----------  --------  --------
+                       Promotion                  1     8512.667     8512.667      0.01    0.9100
+                       Location                   1  5596038.375  5596038.375      8.49    0.0056
+                       Promotion*Location         1       12.042       12.042      0.00    0.9966
+
+                                                                             Standard                    
+              Parameter                                         Estimate        Error   t Value  Pr > |t|
+              -------------------------------------------  -------------  -----------  --------  --------
+              Intercept                                    8579.187500 B  202.9824977     42.27    <.0001
+              Promotion          Promotion                  -29.312500 B  351.5759990     -0.08    0.9339
+              Promotion          NoPromotion                  0.000000 B            .         .         .
+              Location           NorthAmerica              -725.375000 B  287.0606011     -2.53    0.0152
+              Location           Europe                       0.000000 B            .         .         .
+              Promotion*Location Promotion NorthAmerica       2.125000 B  497.2035460      0.00    0.9966
+              Promotion*Location Promotion Europe             0.000000 B            .         .         .
+              Promotion*Location NoPromotion NorthAmerica     0.000000 B            .         .         .
+              Promotion*Location NoPromotion Europe           0.000000 B            .         .         .
+
+ NOTE: The X'X matrix has been found to be singular, and a generalized inverse was used to solve the normal equations.
+       Terms whose estimates are followed by the letter 'B' are not uniquely estimable.
+
