@@ -66,3 +66,37 @@ data sales;
  if Design= 2 AND Quality= 1 then Product_Type=3;
  if Design= 2 AND Quality= 2 then Product_Type=4;
 run;
+
+
+/*T-test Hypothesis*
+	Ho: There is no difference in the avarage of sales unit btw N.A & Europe
+	H1: Average of sales unit in N.A is different from Average of sales unit in europe */ 
+
+proc ttest data=Sales; 
+class Location; 
+ var SalesUnit; 
+ title 'T-Test Sales Unit by location'; 
+run;
+
+/*T-test Hypothesis*
+	Ho: There is no difference in the avarage of price between N.A & Europe 
+	H1: Average of price in N.a is different from average of price in Europe */ 
+/* Note - strange result for variance hypothesis testing*/ 
+
+proc ttest data=Sales; 
+class Location; 
+ var Price; 
+ title 'T-Test Price by Location'; 
+run; 
+
+/*T-test Hypothesis*
+	Ho: There is no difference in the advertising spending btw N.A & Europe
+	H1: Advertising spending in N.A is different from ad spending in Europe*/ 
+
+proc ttest data=Sales; 
+class Location; 
+ var AdvertisingSpending; 
+ title 'T-Test Price by Ads Spend'; 
+run; 
+
+/* Correlation */ 

@@ -44,3 +44,52 @@ NOTE: DATA statement used (Total process time):
       cpu time            0.00 seconds
       
 
+71
+72
+73         /*T-test Hypothesis*
+74         	Ho: There is no difference in the avarage of sales unit btw N.A & Europe
+75         	H1: Average of sales unit in N.A is different from Average of sales unit in europe */
+76
+77         proc ttest data=Sales;
+78         class Location;
+79          var SalesUnit;
+80          title 'T-Test Sales Unit by location';
+81         run;
+NOTE: PROCEDURE TTEST used (Total process time):
+      real time           0.12 seconds
+      cpu time            0.12 seconds
+      
+
+82
+83         /*T-test Hypothesis*
+84         	Ho: There is no difference in the avarage of price between N.A & Europe
+85         	H1: Average of price in N.a is different from average of price in Europe */
+86         /* Note - strange result for variance hypothesis testing*/
+87
+88         proc ttest data=Sales;
+89         class Location;
+90          var Price;
+91          title 'T-Test Price by Location';
+92         run;
+NOTE: PROCEDURE TTEST used (Total process time):
+      real time           0.12 seconds
+      cpu time            0.12 seconds
+      
+
+93
+94         /*T-test Hypothesis*
+95         	Ho: There is no difference in the advertising spending btw N.A & Europe
+96         	H1: Advertising spending in N.A is different from ad spending in Europe*/
+97
+98         proc ttest data=Sales;
+99         class Location;
+100         var AdvertisingSpending;
+101         title 'T-Test Price by Ads Spend';
+102        run;
+NOTE: PROCEDURE TTEST used (Total process time):
+      real time           0.11 seconds
+      cpu time            0.11 seconds
+      
+
+103
+104        /* Correlation */
